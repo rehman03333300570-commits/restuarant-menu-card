@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chicken Zinger Roll - The Wandering Palate</title>
+  <style>
+    html, body { height: 100%; margin: 0; font-family: Arial, sans-serif; }
+    body {
+      position: relative;
+      min-height: 100vh;
+      margin: 0;
+      color: #fff;
+      display: flex; align-items: center; justify-content: center;
+    }
+    /* blurred fixed background (local first, then Unsplash fallback) */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background-image: url("chicken zinger roll.jpg"), url("https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1200&q=80");
+      background-position: center center;
+      background-size: cover;
+      background-repeat: no-repeat;
+      filter: blur(6px);
+      transform: scale(1.03);
+      z-index: -2;
+      will-change: transform;
+    }
+    .overlay { position: absolute; inset: 0; background: rgba(0,0,0,0.36); z-index: 0; }
+    .content { position: relative; z-index: 1; max-width: 900px; padding: 30px; background: rgba(0,0,0,0.25); border-radius: 8px; }
+    h1, h2 { text-align: center; }
+  </style>
+</head>
+<body>
+  <div class="overlay" aria-hidden="true"></div>
+  <div class="content">
+    <h1>Chicken Zinger Roll <hr></h1>
+    <h2>Recipe</h2>
+    <p>Marinate chicken fillets in buttermilk and spices, coat in seasoned flour, and deep-fry until crispy. Toss with shredded lettuce, sliced onions, and a spicy mayo sauce. Wrap in a warm flatbread or tortilla and serve hot.</p>
+  </div>
+</body>
+</html>

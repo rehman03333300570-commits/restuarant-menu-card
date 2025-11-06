@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vanilla Ice Cream - The Wandering Palate</title>
+  <style>
+    html,body{height:100%;margin:0;font-family:Arial,Helvetica,sans-serif}
+    body{position:relative;min-height:100vh;color:#fff;display:flex;align-items:center;justify-content:center}
+    body::before{
+      content: "";
+      position: fixed;
+      inset: 0;
+      background-image: url("vanila1.jpg"), url("https://images.unsplash.com/photo-1505250469679-203ad9ced0cb?auto=format&fit=crop&w=1200&q=80");
+      background-position: center center;
+      background-size: cover;
+      background-repeat: no-repeat;
+      filter: blur(6px);
+      transform: scale(1.03);
+      z-index: -2;
+    }
+    .overlay{position:absolute;inset:0;background:rgba(0,0,0,.36);z-index:0}
+    .content{position:relative;z-index:1;max-width:900px;padding:30px;background:rgba(0,0,0,.25);border-radius:8px}
+    h1,h2{text-align:center}
+  </style>
+</head>
+<body>
+  <div class="overlay" aria-hidden="true"></div>
+  <div class="content">
+    <h1>Vanilla Ice Cream <hr></h1>
+    <h2>Flavor Description</h2>
+    <p>Classic and smooth vanilla ice cream made with real vanilla beans for a delicate and comforting flavor. Great on its own or as a base for creative toppings.</p>
+  </div>
+</body>
+</html>

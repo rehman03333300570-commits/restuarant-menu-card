@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Egg Roll - The Wandering Palate</title>
+  <style>
+    html, body { height: 100%; margin: 0; font-family: Arial, sans-serif; }
+    body {
+      position: relative;
+      min-height: 100vh;
+      margin: 0;
+      color: #fff;
+      display: flex; align-items: center; justify-content: center;
+    }
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background-image: url("egg roll.jpg"), url("https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=1200&q=80");
+      background-position: center center;
+      background-size: cover;
+      background-repeat: no-repeat;
+      filter: blur(6px);
+      transform: scale(1.03);
+      z-index: -2;
+    }
+    .overlay { position: absolute; inset: 0; background: rgba(0,0,0,0.36); z-index: 0; }
+    .content { position: relative; z-index: 1; max-width: 900px; padding: 30px; background: rgba(0,0,0,0.25); border-radius: 8px; }
+    h1, h2 { text-align: center; }
+  </style>
+</head>
+<body>
+  <div class="overlay" aria-hidden="true"></div>
+  <div class="content">
+    <h1>Egg Roll <hr></h1>
+    <h2>Recipe</h2>
+    <p>Whisk eggs with salt and pepper, scramble gently and set aside. Warm a flatbread, spread with chutney or mayo, add the scrambled eggs, sliced cucumbers, and onions, then roll and serve warm.</p>
+  </div>
+</body>
+</html>

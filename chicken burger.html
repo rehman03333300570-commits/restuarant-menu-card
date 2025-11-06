@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Wandering Palate</title>
+  <style>
+    html, body {
+      height: 100%;
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    /* Full-page background image */
+    body {
+      background: url("chicken burger.jpg") no-repeat center center fixed;
+      background-size: cover;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Dark overlay to improve text readability */
+    .overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(0,0,0,0.45);
+      z-index: 0;
+    }
+
+    .content {
+      position: relative;
+      z-index: 1;
+      max-width: 900px;
+      padding: 30px;
+      text-align: left;
+      background: rgba(0,0,0,0.25);
+      border-radius: 8px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.4);
+    }
+
+    h1 {
+      margin: 0 0 8px 0;
+      text-align: center;
+      font-size: 2em;
+    }
+
+    h1 hr {
+      border: 0;
+      height: 2px;
+      background: rgba(255,215,0,0.9);
+      margin-top: 8px;
+      width: 60px;
+    }
+
+    h2 {
+      text-align: center;
+      margin-top: 18px;
+    }
+
+    p {
+      line-height: 1.6;
+      font-size: 1rem;
+    }
+
+    @media (max-width: 600px) {
+      .content { padding: 18px; margin: 16px; }
+      h1 { font-size: 1.6em; }
+    }
+  </style>
+</head>
+<body>
+  <div class="overlay" aria-hidden="true"></div>
+  <div class="content">
+    <h1>Chicken Burger<hr></h1>
+    <h2>Recipe</h2>
+    <p>To make a quick and crispy chicken burger: marinate chicken fillets in yogurt and a mix of spices for at least 30 minutes. Dredge the fillets in seasoned flour and cornstarch, then fry in hot oil for 3–4 minutes per side until golden and cooked through. Toast the buns, spread a simple mayo-based sauce, add lettuce, tomato, and the crispy chicken, then assemble and serve hot.</p>
+  </div>
+</body>
+</html>
